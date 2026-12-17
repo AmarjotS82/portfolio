@@ -10,6 +10,9 @@ export default function Home() {
   
   const projectsOverviewList: Project[] = projects.slice(0, 3);     
   
+  const description = `Im currently 4th year completing my Bachelors of Applied Computer Science at BCIT. 
+                      During my bachelors I did a 1 year co-op at Univerus Software Inc.
+                      as a Junior Developer using React and C#.`
   
   return (
     <>
@@ -20,7 +23,7 @@ export default function Home() {
       </div>
 
       <div className="flex flex-row w-full justify-center ">
-          <p className="text-lg mb-4 font-medium text-center">{"Im currently working at Univerus as a Junior Developer using React and C#."}</p>
+          <p className="text-lg mb-4 w-1/2 font-medium text-center">{description}</p>
       </div>
 
       <div className="flex flex-row w-full justify-center gap-2">
