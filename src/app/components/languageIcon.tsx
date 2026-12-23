@@ -18,7 +18,9 @@ import { FaNodeJs } from "react-icons/fa";
 import { RiNextjsFill } from "react-icons/ri";
 import { FaFigma } from "react-icons/fa";
 import { FaTrello } from "react-icons/fa";
+import { TbBrandCSharp } from "react-icons/tb";
 import { SiPostgresql } from "react-icons/si";
+import { SiVite } from "react-icons/si";
 import Icon from "./CustomIcon";
 import CustomIcon from "./CustomIcon";
 import { IconType } from "react-icons/lib";
@@ -47,6 +49,8 @@ export default function LanguageIcon({langaugeName, size} : {langaugeName : stri
         figma: FaFigma ,
         trello: FaTrello ,
         // sql: SiPostgresql ,
+        csharp: TbBrandCSharp,
+        vite: SiVite
     }
     let name = langaugeName
     const regexParts = langaugeName.split(/\./);
@@ -57,7 +61,6 @@ export default function LanguageIcon({langaugeName, size} : {langaugeName : stri
     const MatchingLanguageIconType : IconType = langaugeIcons[name.toLowerCase()]
     return (
         <CustomIcon IconImg={<MatchingLanguageIconType className={iconSizeStr}/>} Label={langaugeName} />
-            
     )
 
 }

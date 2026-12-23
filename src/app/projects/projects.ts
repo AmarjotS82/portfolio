@@ -1,5 +1,16 @@
 // Month starts ar 0 so January = 0 and December = 11
 export  const projects: Project[] = [
+     {
+        name: "FIM CLI tool",
+        overview: "Linux Log Integrity Monitoring Tool",
+        description:
+            "Spawns a background process to monitor a log file and generate tamper reports comparing line hashes from a proof file all in one place for incident response teams. Test scripts to validate burst writes, incomplete writes, and attackers modifying the proof or log file",
+        languages: ["Python"],
+        githubRepo: "https://github.com/AmarjotS82/FIM-CLI-tool",
+        members: 1,
+        startDate: "September 2026", 
+        endDate: "December 2026",
+    },
     {
         name: "Quizard",
         overview: "A flashcard app that provides AI feedback",
@@ -7,7 +18,7 @@ export  const projects: Project[] = [
             "Quizard is an innovative flashcard application that provides AI feedback. It features an integrated frontend that allows users to quiz themselves and receive feedback on their answers thorugh the backend. The project included comprehensive testing using Playwright to validate React components and UI functionality.We collaborated through feedback , pull requests, and integration using GitHub.",
         languages: ["react", "TypeScript", "Python", "tailwind"],
         githubRepo: "https://github.com/edgarcoime/quizard",
-        members:5,
+        members: 5,
         startDate: "September 2024", 
         endDate: "December 2024",
     },
@@ -28,7 +39,7 @@ export  const projects: Project[] = [
         description:
             "The IPS Project Tracking Tool was developed to track and report on company-specific projects with a granular focus on task-level metrics. Working togehther as a group and with the company's software engineers we created a tool that helped stermline and speed up heir excel based tracking thorugh interactive forms and UI to easily see metrics.",
         languages: ["TypeScript", "React", "tailwind", "Vercel"],
-        members:5,
+        members: 5,
         startDate:"Febuary 2024", 
         endDate:"April 2024",
     },
@@ -64,17 +75,17 @@ export  const projects: Project[] = [
     //     startDate: "March 2024", 
     //     endDate: "April 2024",
     // },
-    {
-        name: "Wave Assault",
-        overview: "wave shooter game where you survive for as long as possible",
-        description:
-            "Wave Assault, developed as a final project, is a game that showcases the effective use of Git for managing branches, pull requests, and issues. The project involved collaboration within a group of five, where team members provided valuable suggestions and improved the game through constructive feedback. By the end of the project I had a better understanding of  Object-Oriented Principles and the SOLID principles.",
-        languages: ["Java", "Processing"],
-        githubRepo: "https://github.com/COMP2522/project-bombpers",
-        members: 19,
-        startDate: "March 2023", 
-        endDate: "April 2023", 
-    },
+    // {
+    //     name: "Wave Assault",
+    //     overview: "wave shooter game where you survive for as long as possible",
+    //     description:
+    //         "Wave Assault, developed as a final project, is a game that showcases the effective use of Git for managing branches, pull requests, and issues. The project involved collaboration within a group of five, where team members provided valuable suggestions and improved the game through constructive feedback. By the end of the project I had a better understanding of  Object-Oriented Principles and the SOLID principles.",
+    //     languages: ["Java", "Processing"],
+    //     githubRepo: "https://github.com/COMP2522/project-bombpers",
+    //     members: 19,
+    //     startDate: "March 2023", 
+    //     endDate: "April 2023", 
+    // },
     // {
     //     name: "Disney Character Mobile App",
     //     overview: "Display API data with a clean UI",

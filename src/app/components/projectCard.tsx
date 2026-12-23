@@ -43,8 +43,8 @@ export default function ProjectCard( {projectDetails} : {projectDetails : Projec
             <div className="flex flex-row text-red-800 dark:text-yellow-300">
               {Name}
             </div>
-            {/* <div className="flex flex-row justify-end items-center">
-              {members > 1 ?  <RiTeamFill className="text-2xl" /> :   <IoPersonSharp className="text-xl" /> }
+            {/* <div className="flex flex-row justfy-between items-start">
+              {projectDetails.members > 1 ?  <RiTeamFill className="text-2xl" /> :   <IoPersonSharp className="text-xl" /> }
             </div> */}
           </div>
         </CardTitle>
